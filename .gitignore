@@ -1,0 +1,8 @@
+node_modules
+dist
+.npm-cache
+*.local
+.DS_Store
+*.log
+# 本地的 npm 缓存路径配置（含 E 盘路径），不提交到 GitHub
+.npmrc
