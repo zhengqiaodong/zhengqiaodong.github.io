@@ -13,6 +13,7 @@
 </template>
 
 <script setup>
+// 博客根组件：负责整体布局（导航栏 + 页面内容 + 页脚）
 import { RouterView } from 'vue-router'
 import NavBar from './components/NavBar.vue'
 
